@@ -1,0 +1,35 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner nam=new Scanner(System.in);
+	System.out.println("WELCOME TO CMR RESTAURENT");
+	System.out.println("Hi Plz Enter your Name:");
+	String name=nam.nextLine();
+	System.out.println("hey "+name+" what do you like to have");
+	System.out.println("1.Dal fry -40\n 2.paneer butter masala-100\n 3.chicken curry-120\n 4.fish fry-100\n 5.tomato curry-30\n ");
+	System.out.println("select from the menu:");
+	int menu=nam.nextInt();
+	System.out.println("plz enter the qty");
+	int qty=nam.nextInt();
+	switch(menu){
+	    case 1:
+	        System.out.println("you selected dal fry pay "+(40*qty));
+	        break;
+	    case 2:
+	        System.out.println("you selected dpaneer butter masala pay "+(100*qty));
+	        break;
+	    case 3:
+	        System.out.println("you selected chicken curry pay "+(120*qty));
+	        break;
+	    case 4:
+	        System.out.println("you selected fish fry pay "+(100*qty));
+	        break;
+	    case 5:
+	        System.out.println("you selected tomato curry pay "+(30*qty));
+	        break;
+	}
+	System.out.println("order placed kindly wait!!");
+	}
+	}
+
