@@ -1,0 +1,43 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner ch=new Scanner(System.in);
+		int marks=ch.nextInt();
+		if(marks>0 && marks<=25){
+		    if(marks%2==0){
+		        System.out.print(marks*2);
+		    }
+		    else
+		        System.out.print(marks/2);
+		}
+		else if(marks>25 && marks<=50){
+		    if(marks%2==0){
+		        System.out.print(marks/2);
+		    }
+		    else
+		        System.out.print(marks*2);
+		}
+		    
+		else if(marks>50 && marks<=75){
+		    if(marks%2==0){
+		        System.out.print(marks*2);
+		    }
+		    else{
+		        System.out.print(marks/2);
+		        
+		    }
+		}
+		else if(marks>75 && marks<=100){
+		    if(marks%2==0){
+		        System.out.print(marks/2);
+		    }
+		    else{
+		        System.out.print(marks*2);}
+		}
+		    
+		else{
+		    System.out.print(marks+1000);
+		}
+	}
+}
